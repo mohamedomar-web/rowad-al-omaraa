@@ -9,11 +9,14 @@
 **Standalone Dual-Track WordPress Theme & School Operations Platform**  
 *Zero Third-Party Plugins · 21 Custom Relational MySQL Tables · 7 Role-Based Portals · Bilingual AR (RTL) / EN (LTR)*
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-rowadalomaraa.site.je-146C43?style=flat-square&logo=googlechrome&logoColor=white)](https://rowadalomaraa.site.je/)
 [![WordPress](https://img.shields.io/badge/WordPress-Custom%20Theme-21759B?style=flat-square&logo=wordpress&logoColor=white)](https://wordpress.org/)
 [![Zero Plugins](https://img.shields.io/badge/Dependencies-Zero%20Plugins-0C7177?style=flat-square)](#)
 [![PHP](https://img.shields.io/badge/PHP-8.0%2B-777BB4?style=flat-square&logo=php&logoColor=white)](#)
 [![MySQL](https://img.shields.io/badge/MySQL-21%20wp__rao__*%20Tables-4479A1?style=flat-square&logo=mysql&logoColor=white)](#database-schema)
 [![Bilingual](https://img.shields.io/badge/Tracks-AR%20RTL%20%7C%20EN%20LTR-74256D?style=flat-square)](#dual-track-architecture)
+
+**[🌐 Live Demo — rowadalomaraa.site.je](https://rowadalomaraa.site.je/)**
 
 </div>
 
