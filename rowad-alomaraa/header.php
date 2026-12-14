@@ -14,7 +14,6 @@ $track = Rowad_I18n::get_track();
 $meta  = Rowad_I18n::get_track_meta($track);
 $route = get_query_var(Rowad_Router::QUERY_VAR, '');
 $is_en = ('en' === $meta['lang']);
-$is_gateway = ('' === $route || 'gateway' === $route);
 ?>
 <!doctype html>
 <html lang="<?php echo esc_attr($meta['lang']); ?>" dir="<?php echo esc_attr($meta['dir']); ?>" data-track="<?php echo esc_attr($track); ?>">
@@ -63,30 +62,7 @@ $is_gateway = ('' === $route || 'gateway' === $route);
 		$portal_url    = is_user_logged_in() ? Rowad_Roles::get_user_portal_url() : Rowad_Router::get_url('login', array('track' => $track));
 		$portal_label  = is_user_logged_in() ? ($is_en ? 'My Portal' : 'بوابتي') : ($is_en ? 'Sign In' : 'تسجيل الدخول');
 
-		if ($is_gateway) {
-			$nav_items = array(
-				array(
-					'label' => 'الرئيسية',
-					'url'   => Rowad_Router::get_url('gateway'),
-					'route' => 'gateway',
-				),
-				array(
-					'label' => 'المسارات',
-					'url'   => '#tracks',
-					'route' => '',
-				),
-				array(
-					'label' => 'البوابات',
-					'url'   => '#portals',
-					'route' => '',
-				),
-				array(
-					'label' => 'تواصل معنا',
-					'url'   => '#contact',
-					'route' => '',
-				),
-			);
-		} elseif ($is_en) {
+		if ($is_en) {
 			$nav_items = array(
 				array(
 					'label' => 'Home',
