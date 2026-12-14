@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "world": "Modern Child-Friendly Dual-Track Campus",
+  "tracks": {
+    "national": {
+      "dir": "rtl",
+      "lang": "ar",
+      "brand": "#0C7177",
+      "brandHover": "#09595E",
+      "brandDark": "#074448",
+      "brandSoft": "#E6F6F5",
+      "fontDisplay": "Readex Pro",
+      "fontBody": "Readex Pro"
+    },
+    "international": {
+      "dir": "ltr",
+      "lang": "en",
+      "brand": "#74256D",
+      "brandHover": "#5C1C56",
+      "brandDark": "#451241",
+      "brandSoft": "#F7ECF6",
+      "fontDisplay": "Nunito",
+      "fontBody": "Onest"
+    }
+  },
+  "shared": {
+    "ground": "#F7FAFA",
+    "surface": "#FFFFFF",
+    "surfaceSubtle": "#EEF4F4",
+    "ink": "#132224",
+    "sunshine": "#F4B942",
+    "gold": "#B3B97D",
+    "border": "#DCE6E7",
+    "radii": {
+      "sm": "10px",
+      "md": "16px",
+      "lg": "24px",
+      "pill": "999px"
+    }
+  }
+}

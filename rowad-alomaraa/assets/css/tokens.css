@@ -1,0 +1,260 @@
+/* ==========================================================================
+   Rowad Al-Omaraa Schools — Modern Child-Friendly Dual-Track Design Tokens
+   Track 1: National Schools ([data-track="national"], Arabic RTL, #0C7177)
+   Track 2: International Schools ([data-track="international"], English LTR, #74256D)
+   Shared Accents: Olive Gold (#B3B97D) + Warm Sunshine (#F4B942)
+   ========================================================================== */
+
+:root {
+  /* Modern Airy School Surfaces */
+  --ground: #F7FAFA;
+  --surface: #FFFFFF;
+  --surface-subtle: #EEF4F4;
+  --surface-raised: #FFFFFF;
+  --ink-bar: #102426;
+  --ink-bar-text: #F4FAFA;
+  --ink-bar-muted: #B6CDCE;
+
+  /* Typography Ink Hierarchy */
+  --ink: #132224;
+  --ink-secondary: #34494B;
+  --ink-muted: #4D6265;
+  --ink-on-brand: #FFFFFF;
+
+  /* Shared Royal Olive-Gold & Warm Child-Friendly Sunshine */
+  --gold: #B3B97D;
+  --gold-deep: #4A501F;
+  --gold-soft: #F2F4E6;
+  --gold-border: #CFD4AC;
+
+  --sunshine: #F4B942;
+  --sunshine-hover: #E5A72B;
+  --sunshine-soft: #FFF6DC;
+  --sunshine-ink: #5E3D00;
+
+  /* Borders & Hairlines */
+  --border: #DCE6E7;
+  --border-strong: #BDD0D2;
+
+  /* Semantic Status Colors (WCAG AA compliant) */
+  --status-success: #146C43;
+  --status-success-bg: #E6F6EE;
+  --status-success-border: #B2E0C8;
+
+  --status-danger: #B02A2A;
+  --status-danger-bg: #FDECEC;
+  --status-danger-border: #F2BDBD;
+
+  --status-warning: #8C5806;
+  --status-warning-bg: #FFF5DD;
+  --status-warning-border: #EED091;
+
+  --status-info: #155682;
+  --status-info-bg: #E8F3FB;
+  --status-info-border: #B8D9EE;
+
+  /* Default Track Brand (National Royal Teal — overridden by [data-track]) */
+  --brand: #0C7177;
+  --brand-hover: #09595E;
+  --brand-dark: #074448;
+  --brand-soft: #E6F6F5;
+  --brand-soft-border: #B4DEDC;
+  --brand-tint-text: #CBE7E8;
+  --brand-secondary: #74256D;
+
+  /* Modern Kid-Friendly Typography Stacks */
+  --font-arabic: 'Readex Pro', system-ui, -apple-system, sans-serif;
+  --font-latin-display: 'Nunito', system-ui, -apple-system, sans-serif;
+  --font-latin-body: 'Onest', system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, 'Cascadia Mono', 'Segoe UI Mono', monospace;
+
+  --font-display: var(--font-arabic);
+  --font-body: var(--font-arabic);
+
+  /* Type Scale */
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.35rem;
+  --text-2xl: 1.75rem;
+  --text-3xl: 2.25rem;
+  --text-4xl: clamp(2rem, 3.6vw, 3.25rem);
+
+  /* Spacing Rhythm (4px base) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-8: 3rem;
+  --space-10: 4.5rem;
+
+  /* Friendly Rounded Geometry */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  /* Elevation (used alone without borders on lifted cards/overlays) */
+  --shadow-card: 0 12px 32px -12px rgba(19, 34, 36, 0.12);
+  --shadow-float: 0 18px 36px -10px rgba(19, 34, 36, 0.18);
+
+  /* Layout Metrics */
+  --container-max: 1280px;
+  --portal-sidebar-w: 268px;
+  --topbar-h: 64px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-out);
+}
+
+/* ==========================================================================
+   Track Overrides
+   ========================================================================== */
+
+[data-track="national"] {
+  --brand: #0C7177;
+  --brand-hover: #09595E;
+  --brand-dark: #074448;
+  --brand-soft: #E6F6F5;
+  --brand-soft-border: #B4DEDC;
+  --brand-tint-text: #CBE7E8;
+  --font-display: var(--font-arabic);
+  --font-body: var(--font-arabic);
+}
+
+[data-track="international"] {
+  --brand: #74256D;
+  --brand-hover: #5C1C56;
+  --brand-dark: #451241;
+  --brand-soft: #F7ECF6;
+  --brand-soft-border: #DEBCE0;
+  --brand-tint-text: #EED4EC;
+  --font-display: var(--font-latin-display);
+  --font-body: var(--font-latin-body);
+}
+
+/* ==========================================================================
+   Global Reset & Browser Surface Theming
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  scrollbar-color: var(--border-strong) var(--ground);
+  scrollbar-width: thin;
+}
+
+body {
+  margin: 0;
+  overflow-x: clip;
+  background-color: var(--ground);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background-color: var(--brand);
+  color: var(--ink-on-brand);
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--ground);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--brand);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  font-family: var(--font-display);
+  color: var(--ink);
+  font-weight: 700;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+[data-track="international"] h1,
+[data-track="international"] h2 {
+  letter-spacing: -0.02em;
+  font-weight: 800;
+}
+
+p {
+  margin: 0;
+  max-width: 68ch;
+}
+
+a {
+  color: var(--brand);
+  text-underline-offset: 0.22em;
+  text-decoration-thickness: 1.5px;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-track="national">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rowad Al-Omaraa — Modern Child-Friendly Dual-Track Design System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800&family=Onest:wght@400;500;600;700&family=Readex+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../rowad-alomaraa/assets/css/tokens.css">
+  <link rel="stylesheet" href="../rowad-alomaraa/assets/css/components.css">
+  <link rel="stylesheet" href="../rowad-alomaraa/assets/css/public.css">
+  <link rel="stylesheet" href="../rowad-alomaraa/assets/css/portal.css">
+</head>
+<body data-track="national">
+
+  <!-- Modern Sticky Header -->
+  <header class="rao-site-header">
+    <div class="rao-container rao-header-inner">
+      <a class="rao-brand-lockup" href="#top">
+        <img id="ds-logo" src="../rowad-alomaraa/assets/brand/logo-national.webp" alt="شعار مدارس رواد الأمراء">
+        <span>
+          <span id="ds-school-name" class="rao-brand-title">مدارس رواد الأمراء</span>
+          <span id="ds-school-sub" class="rao-brand-sub">الأهلية والعالمية · الرياض</span>
+        </span>
+      </a>
+
+      <nav aria-label="Main Navigation">
+        <ul class="rao-nav-list">
+          <li><a id="nav-gallery" href="#slider-preview">المعرض</a></li>
+          <li><a id="nav-illus" href="#illustrations">الرسومات</a></li>
+          <li><a id="nav-tracks" href="#tracks">المسارات</a></li>
+          <li><a id="nav-portals" href="#portals-specimen">البوابات</a></li>
+        </ul>
+      </nav>
+
+      <div class="rao-header-actions">
+        <a class="rao-btn rao-btn-primary rao-btn-sm" href="#portals-specimen">البوابات</a>
+        <button type="button" id="rao-public-menu-toggle" class="rao-btn rao-btn-ghost rao-btn-sm rao-mobile-menu-btn" aria-expanded="false" aria-controls="rao-public-mobile-nav" aria-label="Menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="rao-public-mobile-nav" class="rao-mobile-nav">
+      <ul class="rao-mobile-nav-list">
+        <li><a href="#slider-preview">المعرض الرئيسي</a></li>
+        <li><a href="#illustrations">الرسومات والألوان</a></li>
+        <li><a href="#tracks">اختيار المسار</a></li>
+        <li><a href="#portals-specimen">البوابات الرقمية</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Live Working 3-Slide Interactive Hero Slider -->
+    <section id="slider-preview" class="rao-hero-slider" data-hero-slider aria-label="Hero Slider Specimen">
+      <div class="rao-hero-slides">
+        <article class="rao-hero-slide is-active" aria-hidden="false">
+          <img class="rao-hero-slide-img" src="../rowad-alomaraa/assets/media/campus-exterior.jpeg" alt="مبنى مدارس رواد الأمراء بالرياض">
+          <div class="rao-hero-scrim" aria-hidden="true"></div>
+          <div class="rao-hero-slide-content">
+            <div class="rao-container">
+              <div class="rao-hero-slide-box">
+                <h1 id="ds-slide1-title">حيث تزدهر العقول وتستثمر الأفكار</h1>
+                <p id="ds-slide1-desc">بيئة تعليمية حديثة ومبهجة للأطفال من رياض الأطفال حتى الثانوي، تجمع بين المدارس الأهلية (عربي) والمدارس الدولية (إنجليزي).</p>
+                <div class="rao-hero-slide-actions">
+                  <a class="rao-btn rao-btn-gold rao-btn-lg" href="#tracks">اختر المسار التعليمي</a>
+                  <a class="rao-btn rao-btn-ghost rao-btn-lg" href="#portals-specimen">معاينة البوابات الخمس</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="rao-hero-slide" aria-hidden="true">
+          <img class="rao-hero-slide-img" src="../rowad-alomaraa/assets/media/classroom-active.jpg" alt="التعلم النشط داخل الفصول">
+          <div class="rao-hero-scrim" aria-hidden="true"></div>
+          <div class="rao-hero-slide-content">
+            <div class="rao-container">
+              <div class="rao-hero-slide-box">
+                <h2>تعلّم نشط، مختبرات حديثة، واختبارات ذكية</h2>
+                <p>جداول حصص منظمة وامتحانات إلكترونية مصححة تلقائياً ويدوياً لتجربة تعليمية متكاملة للطالب والمعلم.</p>
+                <div class="rao-hero-slide-actions">
+                  <a class="rao-btn rao-btn-gold rao-btn-lg" href="#illustrations">استعراض الرسومات والهوية</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="rao-hero-slide" aria-hidden="true">
+          <img class="rao-hero-slide-img" src="../rowad-alomaraa/assets/media/bus-fleet.jpeg" alt="أسطول حافلات مدارس رواد الأمراء">
+          <div class="rao-hero-scrim" aria-hidden="true"></div>
+          <div class="rao-hero-slide-content">
+            <div class="rao-container">
+              <div class="rao-hero-slide-box">
+                <h2>رحلات باص آمنة مع تتبع حي لولي الأمر</h2>
+                <p>متابعة لحظية على الخريطة مع إشعارات ركوب ونزول الطفل في كل رحلة صباحية ومسائية بالرياض.</p>
+                <div class="rao-hero-slide-actions">
+                  <a class="rao-btn rao-btn-gold rao-btn-lg" href="#portals-specimen">لوحة الباص والحافلات</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="rao-slider-controls">
+        <div class="rao-container rao-slider-controls-inner">
+          <div class="rao-slider-dots" role="tablist" aria-label="Slide selector">
+            <button type="button" class="rao-slider-dot is-active" aria-label="Slide 1" aria-current="true"></button>
+            <button type="button" class="rao-slider-dot" aria-label="Slide 2" aria-current="false"></button>
+            <button type="button" class="rao-slider-dot" aria-label="Slide 3" aria-current="false"></button>
+          </div>
+          <div class="rao-slider-arrows">
+            <button type="button" class="rao-slider-arrow" data-slider-prev aria-label="Previous slide">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+            <button type="button" class="rao-slider-arrow" data-slider-next aria-label="Next slide">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bespoke Child-Friendly Illustrations & Brand Colors -->
+    <section id="illustrations" class="rao-section">
+      <div class="rao-container">
+        <div class="rao-section-head">
+          <div>
+            <h2 class="rao-section-title">الرسومات المخصصة للأطفال والألوان الرسمية</h2>
+            <p class="rao-section-desc">٣ رسومات حديثة بنمط كتب الأطفال المصورة بألوان المدرسة الحقيقية — بعيداً تماماً عن رسومات الكليب آرت القديمة.</p>
+          </div>
+          <span class="rao-badge rao-badge-gold">Readex Pro · Nunito &amp; Onest</span>
+        </div>
+
+        <div class="rao-kpi-grid" style="margin-bottom:2rem;">
+          <div class="rao-panel" style="padding:1.25rem;">
+            <div style="height:56px;border-radius:10px;background:#0C7177;margin-bottom:0.75rem;"></div>
+            <strong>National Royal Teal</strong>
+            <div style="font-size:0.82rem;color:var(--ink-muted);" class="tabular-nums">#0C7177 · المسار الأهلي</div>
+          </div>
+          <div class="rao-panel" style="padding:1.25rem;">
+            <div style="height:56px;border-radius:10px;background:#74256D;margin-bottom:0.75rem;"></div>
+            <strong>International Royal Plum</strong>
+            <div style="font-size:0.82rem;color:var(--ink-muted);" class="tabular-nums">#74256D · المسار الدولي</div>
+          </div>
+          <div class="rao-panel" style="padding:1.25rem;">
+            <div style="height:56px;border-radius:10px;background:#F4B942;margin-bottom:0.75rem;"></div>
+            <strong>Warm Sunshine Accent</strong>
+            <div style="font-size:0.82rem;color:var(--ink-muted);" class="tabular-nums">#F4B942 · إشراق وملاءمة للأطفال</div>
+          </div>
+          <div class="rao-panel" style="padding:1.25rem;">
+            <div style="height:56px;border-radius:10px;background:#B3B97D;margin-bottom:0.75rem;"></div>
+            <strong>Heritage Olive Gold</strong>
+            <div style="font-size:0.82rem;color:var(--ink-muted);" class="tabular-nums">#B3B97D · الذهبي الزيتوني الرسمي</div>
+          </div>
+        </div>
+
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;">
+          <figure class="rao-folio-cell" style="text-align:center;">
+            <img src="../rowad-alomaraa/assets/illustrations/kids-welcome.png" alt="أطفال يرحبون بالزوار" style="max-height:240px;margin-inline:auto;margin-bottom:1rem;">
+            <h3>الترحيب وبوابة المسارات</h3>
+            <p style="font-size:0.9rem;color:var(--ink-muted);">تُستخدم في شاشة الاختيار الأولى لخلق ترحيب دافئ للطفل وولي الأمر.</p>
+          </figure>
+          <figure class="rao-folio-cell" style="text-align:center;">
+            <img src="../rowad-alomaraa/assets/illustrations/kids-learning.png" alt="أطفال يتعلمون معاً" style="max-height:240px;margin-inline:auto;margin-bottom:1rem;">
+            <h3>التعلّم النشط والاستكشاف</h3>
+            <p style="font-size:0.9rem;color:var(--ink-muted);">تُستخدم في أقسام الرؤية والمناهج لربط التميز الأكاديمي بمتعة التعلم.</p>
+          </figure>
+          <figure class="rao-folio-cell" style="text-align:center;">
+            <img src="../rowad-alomaraa/assets/illustrations/kids-bus.png" alt="حافلة مدرسية مع تتبع GPS" style="max-height:240px;margin-inline:auto;margin-bottom:1rem;">
+            <h3>الحافلة الذكية وتتبع GPS</h3>
+            <p style="font-size:0.9rem;color:var(--ink-muted);">تُستخدم في قسم النقل المدرسي وبوابات تتبع الباص للأهالي.</p>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dual-Track Cards Preview -->
+    <section id="tracks" class="rao-section rao-section--surface">
+      <div class="rao-container">
+        <div class="rao-section-head">
+          <div>
+            <h2 class="rao-section-title">بطاقات اختيار المسار على البوابة الرئيسية</h2>
+            <p class="rao-section-desc">بطاقتان واضحتان بهوية كل فرع مع أزرار دائرية مرنة.</p>
+          </div>
+        </div>
+
+        <div class="rao-gateway-tracks" style="margin-top:0;">
+          <article class="rao-track-card rao-track-card--national" lang="ar" dir="rtl">
+            <div class="rao-track-card-head">
+              <img src="../rowad-alomaraa/assets/brand/logo-national.webp" alt="شعار الأهلية">
+              <div>
+                <h3>مدارس رواد الأمراء الأهلية</h3>
+                <p style="font-size:0.86rem;color:var(--ink-muted);">الرياض · تأسست ١٤٢٩هـ · عربي RTL</p>
+              </div>
+            </div>
+            <div style="display:flex;gap:0.65rem;flex-wrap:wrap;">
+              <button type="button" class="rao-btn rao-btn-national">الدخول للمدارس الأهلية</button>
+              <button type="button" class="rao-btn rao-btn-gold">التسجيل والرسوم</button>
+            </div>
+          </article>
+
+          <article class="rao-track-card rao-track-card--international" lang="en" dir="ltr">
+            <div class="rao-track-card-head">
+              <img src="../rowad-alomaraa/assets/brand/logo-international.jpeg" alt="International Logo">
+              <div>
+                <h3>Rowad Al-Omaraa International</h3>
+                <p style="font-size:0.86rem;color:var(--ink-muted);">Opened 1445 AH · Cognia · English LTR</p>
+              </div>
+            </div>
+            <div style="display:flex;gap:0.65rem;flex-wrap:wrap;">
+              <button type="button" class="rao-btn rao-btn-international">Enter International School</button>
+              <button type="button" class="rao-btn rao-btn-secondary">Programs &amp; Admissions</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Operational Portal Specimen (Synthetic Demo Data) -->
+    <section id="portals-specimen" class="rao-section">
+      <div class="rao-container">
+        <div class="rao-section-head">
+          <div>
+            <h2 class="rao-section-title">معاينة مكونات البوابات الخمس (بيانات عرض تجريبية)</h2>
+            <p class="rao-section-desc">نماذج حية لبطاقات المتابعة، جدول الحصص، وحالات الحضور.</p>
+          </div>
+          <span class="rao-badge rao-badge-warning">Synthetic Demo Specimen</span>
+        </div>
+
+        <div class="rao-kpi-grid" style="margin-bottom:1.5rem;">
+          <div class="rao-kpi"><span class="rao-kpi-label">المعدل العام (تجريبي)</span><strong class="rao-kpi-value">94.5%</strong><span class="rao-kpi-sub">التقدير: A+</span></div>
+          <div class="rao-kpi"><span class="rao-kpi-label">نسبة الحضور</span><strong class="rao-kpi-value">97.2%</strong><span class="rao-kpi-sub">تأخر واحد هذا الفصل</span></div>
+          <div class="rao-kpi"><span class="rao-kpi-label">حافلة النقل المدرسي</span><strong class="rao-kpi-value">BUS-104</strong><span class="rao-kpi-sub">حي إشبيلية · ركب الباص</span></div>
+          <div class="rao-kpi"><span class="rao-kpi-label">الامتحان القادم</span><strong class="rao-kpi-value">25m</strong><span class="rao-kpi-sub">الرياضيات — منتصف الفصل</span></div>
+        </div>
+
+        <div class="rao-table-wrap">
+          <table class="rao-timetable-grid">
+            <thead>
+              <tr>
+                <th>الحصة</th>
+                <th>الأحد</th>
+                <th>الاثنين</th>
+                <th>الثلاثاء</th>
+                <th>الأربعاء</th>
+                <th>الخميس</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th>الحصة 1<br><small>07:30</small></th>
+                <td><div class="rao-slot-card"><span class="rao-slot-subject">الرياضيات</span><span class="rao-slot-meta">قاعة 102 · أ. خالد</span></div></td>
+                <td><div class="rao-slot-card"><span class="rao-slot-subject">لغتي الجميلة</span><span class="rao-slot-meta">قاعة 102 · أ. خالد</span></div></td>
+                <td>—</td>
+                <td><div class="rao-slot-card"><span class="rao-slot-subject">العلوم</span><span class="rao-slot-meta">مختبر العلوم</span></div></td>
+                <td>—</td>
+              </tr>
+              <tr>
+                <th>الحصة 2<br><small>08:20</small></th>
+                <td><div class="rao-slot-card"><span class="rao-slot-subject">العلوم</span><span class="rao-slot-meta">مختبر العلوم</span></div></td>
+                <td>—</td>
+                <td><div class="rao-slot-card"><span class="rao-slot-subject">الرياضيات</span><span class="rao-slot-meta">قاعة 102</span></div></td>
+                <td>—</td>
+                <td><div class="rao-slot-card"><span class="rao-slot-subject">STEM Lab</span><span class="rao-slot-meta">معمل التقنية</span></div></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../rowad-alomaraa/assets/js/public.js"></script>
+</body>
+</html>
